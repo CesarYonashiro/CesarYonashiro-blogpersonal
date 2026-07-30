@@ -1,0 +1,84 @@
+---
+title: Bienvenida
+author: Cesar Yona
+date: '2026-07-29'
+categories: 
+  - pruebas
+image: mapache.jpg
+---
+
+## Hola
+
+Este es **mi primer post.**
+
+Aquí vamos a subir _todo_ lo que querramos con respecto a los datos.
+
+### Contenidos
+
+Muchas cosas lindas.
+
+### Referencias
+
+[Dipositivas del tutorial] (https://santiagorusers.github.io/taller_quarto_blog/taller_quarto_blog.html?view=print#/herramientas-que-usaremos)
+
+```{r}
+#| message: false
+#| warning: false
+
+library(tidyverse)
+
+
+```
+
+
+Bloques de código
+
+Vamos a hacer una suma
+
+```{r}
+2 + 2
+```
+
+Vamos a hacer una multiplicación
+
+```{r}
+2 * 2
+```
+
+En la primera línea puedes ponerles opciones:
+
+#| echo: false para que no muestre el código
+#| eval: false para mostrar código pero no ejecutarlo
+#| warning: false para ocultar mensajes de alerta
+#| error: true para mostrar ejemplos de errores
+#| fig-height: 7 alto de los gráficos
+
+También puedes escribir **código en el texto* así: {r} 2 + 2 y aparecerá sólo el resultado!
+
+```{r}
+#| eval: false
+
+2 * 2
+
+```
+
+```{r}
+#| echo: false
+
+multi <- 2 * 2
+
+```
+
+
+El resultado de esta operación increíble es `{r} multi`
+
+## Subtítulos
+### Subsubtítulos
+**negrita**
+*itálica* o _itálica_
+<u>subrayado</u>
+~~tachado~~
+`código`
+[Enlaces](http://www.enlace.cl)
+Agregar una nota al pie[^1].
+[^1]: Esta es una nota al pie

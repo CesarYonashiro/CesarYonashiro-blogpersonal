@@ -1,0 +1,15 @@
+{
+  "hash": "5515a7a38b81407d7810437b2f16a3b1",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: Bienvenida\nauthor: Cesar Yona\ndate: '2026-07-29'\ncategories: \n  - pruebas\nimage: mapache.jpg\n---\n\n## Hola\n\nEste es **mi primer post.**\n\nAquí vamos a subir _todo_ lo que querramos con respecto a los datos.\n\n### Contenidos\n\nMuchas cosas lindas.\n\n### Referencias\n\n[Dipositivas del tutorial] (https://santiagorusers.github.io/taller_quarto_blog/taller_quarto_blog.html?view=print#/herramientas-que-usaremos)\n\n\n::: {.cell}\n\n```{.r .cell-code}\nlibrary(tidyverse)\n```\n:::\n\n\n\nBloques de código\n\nVamos a hacer una suma\n\n\n::: {.cell}\n\n```{.r .cell-code}\n2 + 2\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 4\n```\n\n\n:::\n:::\n\n\nVamos a hacer una multiplicación\n\n\n::: {.cell}\n\n```{.r .cell-code}\n2 * 2\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 4\n```\n\n\n:::\n:::\n\n\nEn la primera línea puedes ponerles opciones:\n\n#| echo: false para que no muestre el código\n#| eval: false para mostrar código pero no ejecutarlo\n#| warning: false para ocultar mensajes de alerta\n#| error: true para mostrar ejemplos de errores\n#| fig-height: 7 alto de los gráficos\n\nTambién puedes escribir **código en el texto* así: {r} 2 + 2 y aparecerá sólo el resultado!\n\n\n::: {.cell}\n\n```{.r .cell-code}\n2 * 2\n```\n:::\n\n\n\n::: {.cell}\n\n:::\n\n\n\nEl resultado de esta operación increíble es 4\n\n## Subtítulos\n### Subsubtítulos\n**negrita**\n*itálica* o _itálica_\n<u>subrayado</u>\n~~tachado~~\n`código`\n[Enlaces](http://www.enlace.cl)\nAgregar una nota al pie[^1].\n[^1]: Esta es una nota al pie\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
